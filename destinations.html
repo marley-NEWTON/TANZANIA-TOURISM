@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- NAVIGATION -->
+<header id="header">
+    <div class="logo">Explore Tanzania 🇹🇿</div>
+
+    <nav>
+        <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="culture.html">Culture</a></li>
+            <li><a href="travel.html">Travel Guide</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HAMBURGER -->
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<!-- FEATURED DESTINATIONS -->
+<section class="featured-destinations">
+    <div class="section-title">
+        <h2>Top Destinations in Tanzania</h2>
+        <p>Discover Tanzania's most iconic and breathtaking attractions.</p>
+    </div>
+
+    <div class="dest-grid">
+
+        <div class="dest-card">
+            <img src="images/ngeti.webp" alt="Serengeti">
+            <h3>Serengeti</h3>
+        </div>
+
+        <div class="dest-card">
+            <img src="images/kili.avif" alt="Kilimanjaro">
+            <h3>Mount Kilimanjaro</h3>
+        </div>
+
+        <div class="dest-card">
+            <img src="images/zanzi.avif" alt="Zanzibar">
+            <h3>Zanzibar</h3>
+        </div>
+
+        <div class="dest-card">
+            <img src="images/ngoro.avif" alt="Ngorongoro">
+            <h3>Ngorongoro Crater</h3>
+        </div>
+
+    </div>
+
+    <a href="all-dest.html" class="view-all-btn">View All Destinations</a>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-content">
+        <div>
+            <h3>Explore Tanzania</h3>
+            <p>Your gateway to unforgettable experiences.</p>
+        </div>
+    </div>
+    <p class="copyright">© 2026 Explore Tanzania. All rights reserved.</p>
+</footer>
+
+<script>
+function toggleMenu(){
+    document.querySelector('.nav-links').classList.toggle('active');
+}
+
+window.addEventListener("scroll", function(){
+    let header = document.getElementById("header");
+
+    if(window.scrollY > 50){
+        header.classList.add("scrolled");
+    }else{
+        header.classList.remove("scrolled");
+    }
+});
+</script>
+</body>
+</html>

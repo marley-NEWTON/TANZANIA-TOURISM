@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+<header id="header">
+    <div class="logo">Explore Tanzania 🇹🇿</div>
+    <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="culture.html">Culture</a></li>
+            <li><a href="travel.html">Travel Guide</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+
+    <div class="section-title">
+        <h2>Contact Us</h2>
+        <p>We would love to help you plan your Tanzanian adventure.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- CONTACT INFO -->
+        <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <p>Have questions about destinations, culture, or travel planning? Reach out to us anytime.</p>
+
+            <div class="info-item">
+                📍 <span>Dar es Salaam, Tanzania</span>
+            </div>
+
+            <div class="info-item">
+                📧 <span>info@exploretanzania.com</span>
+            </div>
+
+            <div class="info-item">
+                📞 <span>+255 700 000 000</span>
+            </div>
+
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form">
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Subject">
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-content">
+        <div>
+            <h3>Explore Tanzania</h3>
+            <p>Your gateway to unforgettable experiences.</p>
+        </div>
+    </div>
+    <p class="copyright">© 2026 Explore Tanzania. All rights reserved.</p>
+</footer>
+
+<script>
+function toggleMenu(){
+    document.querySelector('.nav-links').classList.toggle('active');
+}
+
+window.addEventListener("scroll", function(){
+    let header = document.getElementById("header");
+
+    if(window.scrollY > 50){
+        header.classList.add("scrolled");
+    }else{
+        header.classList.remove("scrolled");
+    }
+});
+</script>
+</body>
+</html>

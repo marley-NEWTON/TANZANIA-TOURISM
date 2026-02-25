@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- NAVIGATION -->
+<header id="header">
+    <div class="logo">Explore Tanzania 🇹🇿</div>
+    <nav>
+        <ul class="nav-links">
+         <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="culture.html">Culture</a></li>
+            <li><a href="travel.html">Travel Guide</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+    <!-- CULTURE SECTION -->
+<section class="culture-section">
+
+    <div class="section-title">
+        <h2>Tanzania Cultural Heritage</h2>
+        <p>Experience the rich traditions, tribes, music, and history of Tanzania.</p>
+    </div>
+
+    <div class="culture-grid">
+
+        <div class="culture-card" style="background-image:url(images/maasai.avif);">
+            <div class="culture-overlay">
+                <h3>Maasai Tribe</h3>
+                <p>Famous for colorful attire, beadwork, and traditional dances.</p>
+            </div>
+        </div>
+
+        <div class="culture-card" style="background-image:url(images/tradional\ dnce.png);">
+            <div class="culture-overlay">
+                <h3>Traditional Dances</h3>
+                <p>Energetic ngoma performances from different regions.</p>
+            </div>
+        </div>
+
+        <div class="culture-card" style="background-image:url(images/ugali.jpg);">
+            <div class="culture-overlay">
+                <h3>Swahili Cuisine</h3>
+                <p>Enjoy local dishes like pilau, ugali, mishkaki and seafood.</p>
+            </div>
+        </div>
+
+        <div class="culture-card" style="background-image:url(images/stone.jpg);">
+            <div class="culture-overlay">
+                <h3>Stone Town</h3>
+                <p>A UNESCO heritage site rich in history and architecture.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-content">
+        <div>
+            <h3>Explore Tanzania</h3>
+            <p>Your gateway to unforgettable experiences.</p>
+        </div>
+    </div>
+    <p class="copyright">© 2026 Explore Tanzania. All rights reserved.</p>
+</footer>
+
+<script>
+function toggleMenu(){
+    document.querySelector('.nav-links').classList.toggle('active');
+}
+
+window.addEventListener("scroll", function(){
+    let header = document.getElementById("header");
+
+    if(window.scrollY > 50){
+        header.classList.add("scrolled");
+    }else{
+        header.classList.remove("scrolled");
+    }
+});
+</script>
+</body>
+</html>

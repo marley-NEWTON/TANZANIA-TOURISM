@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Tanzania</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header id="header">
+    <div class="logo">Explore Tanzania 🇹🇿</div>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="culture.html">Culture</a></li>
+            <li><a href="travel.html">Travel Guide</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HAMBURGER -->
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="slider">
+        <img src="images/serengeti.avif" class="slide active">
+        <img src="images/kilimanjaro2.avif" class="slide">
+        <img src="images/zanzibar.avif" class="slide">
+    </div>
+
+    <div class="hero-content">
+        <h1>Discover Tanzania</h1>
+        <p>Wildlife • Mountains • Beaches • Culture</p>
+        <a href="all-dest.html" class="btn">Explore Now</a>
+    </div>
+</section>
+
+<!-- ABOUT PREVIEW -->
+<section class="about">
+    <h2>About Tanzania</h2>
+    <p>
+        Tanzania is one of Africa's most breathtaking destinations.
+        From the endless plains of Serengeti to the white beaches of Zanzibar,
+        the country offers unforgettable travel experiences.
+    </p>
+</section>
+
+<!-- DESTINATIONS PREVIEW -->
+<section class="destinations">
+    <h2>Top Attractions</h2>
+    <div class="cards">
+
+        <div class="card">
+            <img src="images/ngeti.webp">
+            <h3>Serengeti</h3>
+        </div>
+
+        <div class="card">
+            <img src="images/kili.avif">
+            <h3>Kilimanjaro</h3>
+        </div>
+
+        <div class="card">
+            <img src="images/zanzi.avif">
+            <h3>Zanzibar</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- WHY CHOOSE TANZANIA -->
+<section class="why">
+    <h2>Why Visit Tanzania?</h2>
+    <div class="features">
+        <div>
+            <h3>🌍 World Class Safari</h3>
+            <p>Experience the Great Migration and Big Five wildlife.</p>
+        </div>
+        <hr>
+        <div>
+            <h3>🏔 Africa's Highest Peak</h3>
+            <p>Climb Mount Kilimanjaro and reach Uhuru Peak.</p>
+        </div>
+        <hr>
+        <div>
+            <h3>🏖 Tropical Beaches</h3>
+            <p>Relax on the crystal clear waters of Zanzibar.</p>
+        </div>
+        <hr>
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta">
+    <h2>Start Your Adventure Today</h2>
+    <a href="contact.html" class="btn">Plan Your Trip</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-content">
+        <div>
+            <h3>Explore Tanzania</h3>
+            <p>Your gateway to unforgettable experiences.</p>
+        </div>
+    </div>
+    <p class="copyright">© 2026 Explore Tanzania. All rights reserved.</p>
+</footer>
+
+<script>
+    function toggleMenu(){
+    document.querySelector('.nav-links').classList.toggle('active');
+}
+const slides = document.querySelectorAll('.slide');
+let current = 0;
+setInterval(()=>{
+    slides[current].classList.remove('active');
+    current = (current+1)%slides.length;
+    slides[current].classList.add('active');
+},4000);
+
+
+window.addEventListener("scroll", function(){
+    let header = document.getElementById("header");
+
+    if(window.scrollY > 50){
+        header.classList.add("scrolled");
+    }else{
+        header.classList.remove("scrolled");
+    }
+});
+</script>
+
+</body>
+</html>

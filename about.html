@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Tanzania - Explore Tanzania</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header id="header">
+    <div class="logo">Explore Tanzania 🇹🇿</div>
+    <nav>
+        <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="culture.html">Culture</a></li>
+            <li><a href="travel.html">Travel Guide</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<!-- HERO ABOUT -->
+<section class="about-hero">
+    <div class="about-hero-content">
+        <h1>About Tanzania</h1>
+        <p>The Heart of East Africa’s Nature and Culture</p>
+    </div>
+</section>
+
+<!-- STORY -->
+<section class="story">
+    <div class="content">
+        <h2>Our Story</h2>
+        <p>
+            Tanzania is a land of natural wonders, home to the majestic Serengeti, 
+            Africa’s highest peak Kilimanjaro, the UNESCO World Heritage site of Ngorongoro Crater, 
+            and the pristine beaches of Zanzibar. Our mission is to showcase Tanzania’s unique 
+            heritage through innovative digital platforms.
+        </p>
+    </div>
+</section>
+
+<!-- MISSION & VISION -->
+<section class="mission-vision">
+    <div class="box">
+        <h3>Our Mission</h3>
+        <p>To promote Tanzania’s natural and cultural heritage globally using digital innovation.</p>
+    </div>
+    <div class="box">
+        <h3>Our Vision</h3>
+        <p>To make Tanzania the top-of-mind destination for sustainable tourism and education.</p>
+    </div>
+</section>
+
+<!-- VALUES -->
+<section class="values">
+    <h2>Core Values</h2>
+    <div class="features">
+        <div class="feature">
+            <h3>🌿 Sustainability</h3>
+            <p>We believe in promoting eco-friendly tourism practices.</p>
+        </div>
+        <div class="feature">
+            <h3>🎓 Education</h3>
+            <p>Knowledge sharing and awareness are central to our mission.</p>
+        </div>
+        <div class="feature">
+            <h3>🤝 Respect</h3>
+            <p>Respect for Tanzania's culture, wildlife, and communities.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-content">
+        <div>
+            <h3>Explore Tanzania</h3>
+            <p>Your gateway to unforgettable experiences.</p>
+        </div>
+    </div>
+    <p class="copyright">© 2026 Explore Tanzania. All rights reserved.</p>
+</footer>
+
+<script>
+function toggleMenu(){
+    document.querySelector('.nav-links').classList.toggle('active');
+}
+window.addEventListener("scroll", function(){
+    let header = document.getElementById("header");
+
+    if(window.scrollY > 50){
+        header.classList.add("scrolled");
+    }else{
+        header.classList.remove("scrolled");
+    }
+});
+</script>
+
+</body>
+</html>
